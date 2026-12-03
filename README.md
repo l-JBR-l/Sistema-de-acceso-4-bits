@@ -10,7 +10,7 @@ Desarrollo práctico de un **Sistema de Control de Acceso y Aforo para un Labora
 **Fecha de desarrollo:** 27 de noviembre de 2026  
 **Institución:** Universidad de las Américas Puebla (UDLAP) — Escuela de Ingeniería, Departamento de Computación, Electrónica y Mecatrónica (CEM)
 
-![Vista panorámica del sistema completo durante una prueba](media/images/fig01_vista_panoramica.jpg)
+![Vista panorámica del sistema completo durante una prueba](media/images/fig01_vista_panoramica.jpeg)
 
 ---
 
@@ -67,7 +67,7 @@ Este proyecto se publica con fines educativos bajo licencia MIT. Antes de energi
 
 | Puertos PMOD (`JA` y `JB`) | Circuito Externo en Protoboard |
 | :---: | :---: |
-| ![Detalle de puertos PMOD JA y JB](media/images/fig02_detalle_pmod.jpg) | ![Detalle del circuito en protoboard](media/images/fig03_detalle_protoboard.jpg) |
+| ![Detalle de puertos PMOD JA y JB](media/images/fig02_detalle_pmod.jpeg) | ![Detalle del circuito en protoboard](media/images/fig03_detalle_protoboard.jpeg) |
 
 ### Tabla Completa de Asignación de Pines (`Basys3_Prototipo.xdc`)
 
@@ -129,8 +129,8 @@ Este proyecto se publica con fines educativos bajo licencia MIT. Antes de energi
 ├── sim/
 │   └── tb_Control_Acceso_Basys3.vhd   # Banco de pruebas automatizado en VHDL
 ├── media/
-│   ├── images/                        # Fotografías del montaje físico y estados operativos
-│   └── videos/                        # Videos cortos de demostración funcional
+│   ├── images/                        # Fotografías del montaje físico y estados operativos (.jpeg)
+│   └── videos/                        # Videos cortos de demostración funcional (.mp4)
 └── README.md                          # Documentación técnica, validación y análisis del proyecto
 ```
 
@@ -154,13 +154,13 @@ El funcionamiento del prototipo fue validado tanto en simulación como en labora
 
 | Estado / Prueba | Evidencia Fotográfica | Comportamiento Verificado en Hardware |
 | :--- | :---: | :--- |
-| **Reposo (`IDLE`)** | ![Estado IDLE](media/images/fig04_estado_idle.jpg) | Display en `-00`, todos los LEDs indicadores apagados y brazo del servomotor SG90 en `0°` (puerta cerrada). |
-| **Captura (`CAPTURE`)** | ![Estado CAPTURE](media/images/fig05_estado_capture.jpg) | Display en `C-00` al ingresar bits; `LD14` enciende como espejo lógico de `SW0`. |
-| **Autorizado (`GRANTED`)** | ![Estado GRANTED](media/images/fig06_estado_granted.jpg) | Clave `1010` aceptada: display marca `-01`, LED verde (`LD0` + `JA2`) encendido 2 s y servo girado a `~75°`. |
-| **Denegado (`DENIED`)** | ![Estado DENIED](media/images/fig07_estado_denied.jpg) | Clave incorrecta o cupo `15/15`: display muestra `E-00`, LED rojo (`LD1` + `JA3`) encendido 2 s y servo cerrado (`0°`). |
-| **Bloqueado (`LOCKED`)** | ![Estado LOCKED](media/images/fig08_estado_locked.jpg) | Tras 3 fallos: display fijo en `L-00`, LED amarillo (`LD2` + `JA4`) permanente y rechazo de clave regular `1010`. |
-| **Modo Admin (`1111`)** | ![Sesión Admin](media/images/fig09_sesion_admin.jpg) | Clave `1111` (o `BTNR`) desbloquea el sistema: display en `A-01`, `LD15` y LED transparente (`JA7`) encendidos. |
-| **Historial (`SW15='1'`)** | ![Consulta Histórica](media/images/fig10_consulta_historial.jpg) | Con sesión Admin activa y `SW15` arriba, el display muestra el acumulado histórico de ingresos (`00`–`99`). |
+| **Reposo (`IDLE`)** | ![Estado IDLE](media/images/fig04_estado_idle.jpeg) | Display en `-00`, todos los LEDs indicadores apagados y brazo del servomotor SG90 en `0°` (puerta cerrada). |
+| **Captura (`CAPTURE`)** | ![Estado CAPTURE](media/images/fig05_estado_capture.jpeg) | Display en `C-00` al ingresar bits; `LD14` enciende como espejo lógico de `SW0`. |
+| **Autorizado (`GRANTED`)** | ![Estado GRANTED](media/images/fig06_estado_granted.jpeg) | Clave `1010` aceptada: display marca `-01`, LED verde (`LD0` + `JA2`) encendido 2 s y servo girado a `~75°`. |
+| **Denegado (`DENIED`)** | ![Estado DENIED](media/images/fig07_estado_denied.jpeg) | Clave incorrecta o cupo `15/15`: display muestra `E-00`, LED rojo (`LD1` + `JA3`) encendido 2 s y servo cerrado (`0°`). |
+| **Bloqueado (`LOCKED`)** | ![Estado LOCKED](media/images/fig08_estado_locked.jpeg) | Tras 3 fallos: display fijo en `L-00`, LED amarillo (`LD2` + `JA4`) permanente y rechazo de clave regular `1010`. |
+| **Modo Admin (`1111`)** | ![Sesión Admin](media/images/fig09_sesion_admin.jpeg) | Clave `1111` (o `BTNR`) desbloquea el sistema: display en `A-01`, `LD15` y LED transparente (`JA7`) encendidos. |
+| **Historial (`SW15='1'`)** | ![Consulta Histórica](media/images/fig10_consulta_historial.jpeg) | Con sesión Admin activa y `SW15` arriba, el display muestra el acumulado histórico de ingresos (`00`–`99`). |
 
 ### Videos Cortos de Validación Funcional (`media/videos/`)
 1. **Video 1 — Ciclo completo de entrada y salida (`20–25 s`):** Ingreso de clave regular `1010` (`-00` → `-01`, apertura del servo a `75°` por 2 s) y pulsación de `B2` para salida (`-01` → `-00` con apertura de puerta).
@@ -257,3 +257,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
