@@ -204,9 +204,9 @@ Se diseñó, simuló e implementó satisfactoriamente el sistema de control de a
 Este proyecto fue desarrollado para el curso **LRT2022 Diseño Digital (Sección 1 — Equipo 2)** por:
 
 - **Jesús Baruj Ruíz Rueda** — `178009`  
-  Programa: Nanotecnología e Ingeniería Molecular — Universidad de las Américas Puebla (UDLAP)
+  Programa: Ingeniería Biomédica/Nanotecnología e Ingeniería Molecular — Universidad de las Américas Puebla (UDLAP)
 - **Santiago Joshua Ruíz Rueda** — `180851`  
-  Universidad de las Américas Puebla (UDLAP)
+  Programa: Ingeniería en Sistemas — Universidad de las Américas Puebla (UDLAP)
 
 ---
 
