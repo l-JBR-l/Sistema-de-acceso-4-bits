@@ -182,9 +182,9 @@ El funcionamiento del prototipo fue validado tanto en simulación como en labora
 Se diseñó, simuló e implementó satisfactoriamente el sistema de control de acceso y aforo para un laboratorio sobre la FPGA **Digilent Basys 3**, verificando el cumplimiento de todos los requisitos funcionales y del desafío adicional en hardware real. La combinación de una FSM de Moore de 6 estados, filtros antirrebote de 20 ms, multiplexación de displays a ~763 Hz y control PWM de 50 Hz demostró ser robusta y determinista.
 
 **Líneas de trabajo futuro:**
-- Permitir la actualización dinámica de contraseñas desde una interfaz de administración.
-- Incorporar comunicación serial UART hacia una PC para el registro histórico en base de datos y soporte multipuerta.
-- Añadir sensores infrarrojos/ultrasónicos de cruce y alertas sonoras mediante buzzer en puerto PMOD.
+- Permitir la actualización de contraseñas desde una interfaz de administración.
+- Incorporar comunicación hacia una PC para el registro histórico en base de datos y soporte multipuerta.
+- Añadir sensores y alertas sonoras mediante buzzer en puerto PMOD.
 
 ---
 
